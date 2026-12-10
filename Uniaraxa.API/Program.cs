@@ -11,7 +11,7 @@ builder.Services.AddSwaggerGen();
 builder.Services.AddControllers();
 
 
-builder.Services.AddScoped<ILivrosRepository, LivrosRepository>();
+builder.Services.AddSingleton<ILivrosRepository, LivrosRepository>();
 builder.Services.AddScoped<LivrosService>();
 
 // ALUNO: registrar interfaces e implementações de repositórios e serviços aqui.
